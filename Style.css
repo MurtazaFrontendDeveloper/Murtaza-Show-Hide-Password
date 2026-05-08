@@ -85,3 +85,32 @@ i:hover ~ .Icon-Hover{
     visibility: visible;
     opacity: 1;
 }
+
+
+/* Responsive Area  */
+
+@media (max-width: 400px){
+
+    .Container{
+        width: 90%;
+        height: 55px;
+    }
+
+    .Container .Input{
+        font-size: 15px;
+        padding-left: 15px;
+        padding-right: 55px;
+    }
+
+    .Container > i{
+        font-size: 22px;
+        right: 15px;
+    }
+
+    .Container .Icon-Hover{
+        font-size: 12px;
+        padding: 6px 12px;
+        top: -38px;
+    }
+
+}
