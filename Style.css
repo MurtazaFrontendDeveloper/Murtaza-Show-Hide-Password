@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Container{
+    position: relative;
+    width: 350px;
+    height: 60px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.Container .Input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    padding-left: 18px;
+    padding-right: 60px;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+.Container .Input::placeholder{
+    color: #cbd5e1;
+}
+.Container .Input:focus{
+    box-shadow: inset 0 0 0 2px #38bdf8;
+    border-radius:15px;
+}
+.Container > i{
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    transform: translateY(-50%);
+    font-size: 24px;
+    color: #38bdf8;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.Container > i:hover{
+    color: #67e8f9;
+    transform: translateY(-50%) scale(1.1);
+}
+.Container .Icon-Hover{
+    position: absolute;
+    top: -42px;
+    right: 0;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s ease;
+    white-space: nowrap;
+    z-index: 10;
+}
+.Container .Icon-Hover::after{
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    right: 20px;
+    width: 12px;
+    height: 12px;
+    background: #38bdf8;
+    transform: rotate(45deg);
+}
+i:hover ~ .Icon-Hover{
+    visibility: visible;
+    opacity: 1;
+}
